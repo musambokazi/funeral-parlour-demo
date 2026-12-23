@@ -1,0 +1,9 @@
+body{font:18px/1.5 Georgia,serif;margin:0;background:#fff;color:#1c2430}
+header{background:#2b2350;color:#fff;padding:1rem}h1{margin:0}
+main{max-width:44rem;margin:auto;padding:1rem}
+label{display:block;margin:.5rem 0}
+input:not([type=checkbox]),select{display:block;width:100%;box-sizing:border-box;font:inherit;padding:.5rem}
+button{font:inherit;padding:.6rem 1rem;margin:.3rem .3rem .3rem 0;background:#2b2350;color:#fff;border:0;border-radius:4px}
+section{border-top:3px solid #b08d3c;margin-top:1.5rem}
+#receipt{border:2px solid #000;padding:1rem;margin-top:1rem}
+@media print{header,form,#clients,#receipt button{display:none}}

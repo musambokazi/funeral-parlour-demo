@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Funeral Parlour Demo</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Funeral Parlour</h1><p>Demo only. Do not enter real personal details.</p></header>
+<main>
+<form id="login"><label>Phone number, or “staff”<input name="user" required></label><label>PIN or password<input name="secret" type="password" required></label><button>Log in</button></form>
+<form id="register" hidden><h2>Register a client</h2><label>Name<input name="name" required></label><label>Phone<input name="phone" required></label><label>PIN<input name="pin" type="password" required></label><label class="check"><input type="checkbox" name="consent" value="yes" required> Client agrees to us storing these details to manage their plan</label><button>Register client</button></form>
+<div id="clients"></div><div id="receipt" hidden></div>
+</main><script src="app.js"></script></body></html>
